@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.NovarioN.app",
+      "sha256_cert_fingerprints": [
+        "45:91:67:26:16:E1:15:77:29:3D:A3:66:10:49:07:E8:22:D4:B5:DC:C6:E9:87:53:B8:D4:2B:ED:EF:0E:91:79"
+      ]
+    }
+  }
+]
