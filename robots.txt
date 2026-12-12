@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://natanaelsimarmata.github.io/sitemap.xml
