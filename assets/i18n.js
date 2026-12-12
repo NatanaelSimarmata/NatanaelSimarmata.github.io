@@ -28,6 +28,7 @@
     support_title:"Support NovarioN",
     support_d:"NovarioN is built and maintained independently, free and without ads. If you enjoy it, any support means a lot.",
     lic_title:"License & credits",
+    social_title:"Social media",
     lic_d:'NovarioN is developed by NOVA. Releases and source code: <a href="https://github.com/NatanaelSimarmata/NovarioN" rel="noopener">github.com/NatanaelSimarmata/NovarioN</a>.',
     data_d:"Music & lyrics data from YouTube Music, Deezer & LRCLIB.",
     nf_t:"This page drifted into the void.",nf_b:"Back to home"
