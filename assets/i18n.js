@@ -28,8 +28,8 @@
     support_title:"Support NovarioN",
     support_d:"NovarioN is built and maintained independently, free and without ads. If you enjoy it, any support means a lot.",
     lic_title:"License & credits",
-    lic_d:'NovarioN is built on <a href="https://github.com/MetrolistGroup/Metrolist" rel="noopener">Metrolist</a> and released under the <a href="https://www.gnu.org/licenses/gpl-3.0.html" rel="noopener">GPL-3.0</a> license. Releases and source code (coming soon): <a href="https://github.com/NatanaelSimarmata/NovarioN" rel="noopener">github.com/NatanaelSimarmata/NovarioN</a>.',
-    data_d:"Music and lyrics data from YouTube Music, Deezer and LRCLIB. NovarioN is not affiliated with YouTube, Google, Deezer or Spotify.",
+    lic_d:'NovarioN is developed by NOVA. Releases and source code: <a href="https://github.com/NatanaelSimarmata/NovarioN" rel="noopener">github.com/NatanaelSimarmata/NovarioN</a>.',
+    data_d:"Music & lyrics data from YouTube Music, Deezer & LRCLIB.",
     nf_t:"This page drifted into the void.",nf_b:"Back to home"
   };
   var ID={}, btn=document.getElementById('langBtn');
