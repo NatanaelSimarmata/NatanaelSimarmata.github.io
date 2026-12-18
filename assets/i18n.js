@@ -13,7 +13,7 @@
     f_together_t:"Listen Together & Chat",f_together_d:"Follow friends, listen to the same song at the same time, and chat WhatsApp-style right inside the app.",
     f_offline_t:"Offline",f_offline_d:"Download songs, use Smart Downloads, and keep playing when the internet drops with offline mode.",
     f_yt_t:"Ad-free YouTube mode",f_yt_d:"For Google accounts: Home, Shorts, search, history, Watch later, live chat, comments and video downloads up to 2K.",
-    f_ai_t:"✦ Gemini AI",f_ai_d:"Voice or text commands like “Hai, open Faded by Alan”, ask AI about a video, and set volume, EQ, tempo and pitch.",
+    f_ai_t:"✦ NovarioN AI",f_ai_d:"Voice or text commands like “Hai, open Faded by Alan”, ask AI about a video, and set volume, EQ, tempo and pitch.",
     f_di_t:"Dynamic Island",f_di_d:"A floating island with several presets, a lyrics card, a draggable progress bar and a ✦ AI button. No Accessibility permission needed.",
     f_streak_t:"Streaks & Achievements",f_streak_d:"Keep a daily streak and grow your flame from the first spark all the way to the Golden Crown. Rare achievements like White Holes await the most loyal.",
     f_recap_t:"Yearly Recap",f_recap_d:"From 1 November to 31 December, see your top songs, artists and minutes listened this year, then share them.",
