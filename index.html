@@ -42,7 +42,7 @@
       <p class="tagline" data-i18n="tagline">Musik, lirik, dan semesta milikmu, dalam satu aplikasi.</p>
       <p class="lead" data-i18n="lead">Putar lagu dengan lirik yang bergerak mengikuti musik, buat Poster & Video lirik sendiri, dengar bareng teman, dan simpan semuanya untuk offline. Gratis.</p>
       <div class="cta">
-        <a class="btn primary" href="https://github.com/NatanaelSimarmata/NovarioN/releases/latest" rel="noopener">
+        <a class="btn primary" id="downloadBtn" href="https://github.com/NatanaelSimarmata/NovarioN/releases/latest/download/NovarioN.1.23.apk" rel="noopener">
           <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M12 3v10.6l3.3-3.3 1.4 1.4L12 16.4l-4.7-4.7 1.4-1.4 3.3 3.3V3h2zM5 19h14v2H5z"/></svg>
           <span data-i18n="download">Download APK</span>
         </a>
@@ -59,6 +59,7 @@
   <section id="fitur" class="section">
     <h2 data-i18n="features_title">Semua yang kamu butuh untuk menikmati musik</h2>
     <div class="grid">
+      <article class="card"><div class="ic">✦</div><h3 data-i18n="f_123_t">Baru di 1.23</h3><p data-i18n="f_123_d">EQ 10 band + AutoEQ pintar, Liquid Glass toggle terpisah, romanisasi 13 bahasa langsung aktif, 20 bahasa UI, Wear OS menyatu di satu APK, dan source code terbuka (GPL-3.0).</p></article>
       <article class="card"><div class="ic">♪</div><h3 data-i18n="f_lyrics_t">Lirik tersinkron</h3><p data-i18n="f_lyrics_d">Lirik dicari dari banyak penyedia sekaligus dan bergerak mengikuti lagu. Ada animasi lirik cepat, terjemahan, dan romanisasi.</p></article>
       <article class="card"><div class="ic">✎</div><h3 data-i18n="f_proj_t">Buat Proyek</h3><p data-i18n="f_proj_d">Bikin Poster dan Video lirik dengan editor bergaya CapCut: pratinjau, timeline, undo/redo, template, dan Galeri Template.</p></article>
       <article class="card"><div class="ic">◎</div><h3 data-i18n="f_together_t">Dengar Bersama & Obrolan</h3><p data-i18n="f_together_d">Ikuti teman, dengar lagu yang sama di waktu yang sama, dan ngobrol gaya WhatsApp langsung di dalam aplikasi.</p></article>
@@ -77,7 +78,7 @@
   <section id="pasang" class="section">
     <h2 data-i18n="install_title">Cara pasang</h2>
     <ol class="steps">
-      <li><span>1</span><div><h3 data-i18n="s1_t">Unduh APK</h3><p data-i18n="s1_d">Ketuk “Download APK” di atas. File diunduh dari halaman rilis resmi NovarioN di GitHub.</p></div></li>
+      <li><span>1</span><div><h3 data-i18n="s1_t">Unduh APK</h3><p data-i18n="s1_d">Ketuk “Download APK” di atas — file APK langsung terunduh, tanpa mampir ke halaman lain.</p></div></li>
       <li><span>2</span><div><h3 data-i18n="s2_t">Izinkan sumber tidak dikenal</h3><p data-i18n="s2_d">Saat membuka file, Android akan meminta izin “Pasang aplikasi tidak dikenal” untuk browser atau pengelola file. Aktifkan sekali saja.</p></div></li>
       <li><span>3</span><div><h3 data-i18n="s3_t">Kalau Play Protect memberi peringatan</h3><p data-i18n="s3_d">NovarioN tidak dipasang dari Play Store, jadi Play Protect bisa menampilkan peringatan. Pilih “Detail lainnya”, lalu “Tetap instal”.</p></div></li>
       <li><span>4</span><div><h3 data-i18n="s4_t">Buka & masuk</h3><p data-i18n="s4_d">Masuk dengan Google untuk fitur lengkap dan data yang ikut kembali saat ganti HP, atau masuk sebagai tamu.</p></div></li>
@@ -113,5 +114,17 @@
 </footer>
 
 <script src="assets/i18n.js"></script>
+<script>
+// Tombol unduh: href bawaan langsung ke APK rilis saat ini; skrip ini
+// memperbaruinya ke aset .apk rilis terbaru apa pun nama versinya,
+// jadi rilis berikutnya tidak perlu mengubah website.
+fetch('https://api.github.com/repos/NatanaelSimarmata/NovarioN/releases/latest')
+  .then(function(r){return r.ok?r.json():null})
+  .then(function(rel){
+    if(!rel||!rel.assets)return;
+    var apk=rel.assets.filter(function(a){return /\.apk$/i.test(a.name)})[0];
+    if(apk&&apk.browser_download_url)document.getElementById('downloadBtn').href=apk.browser_download_url;
+  }).catch(function(){});
+</script>
 </body>
 </html>
