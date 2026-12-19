@@ -7,7 +7,7 @@
     download:"Download APK",howto:"How to install",
     req:"Requires Android 8.0 or newer · Official download from GitHub",
     features_title:"Everything you need to enjoy music",
-    f_123_t:"New in 1.23",f_123_d:"10-band EQ + smart AutoEQ, a separate Liquid Glass toggle, romanization for 13 languages on by default, 20 UI languages, Wear OS built into the same APK, and open source code (GPL-3.0).",
+    f_123_t:"New in 1.23",f_123_d:"10-band EQ + smart AutoEQ, a separate Liquid Glass toggle, romanization for 13 languages on by default, 20 UI languages, Wear OS built into the same APK, and community addons.",
     f_lyrics_t:"Synced lyrics",f_lyrics_d:"Lyrics are fetched from many providers at once and move with the song, with quick-lyric animations, translation and romanization.",
     f_proj_t:"Create Project",f_proj_d:"Make lyric Posters and Videos in a CapCut-style editor: preview, timeline, undo/redo, templates and a Template Gallery.",
     f_together_t:"Listen Together & Chat",f_together_d:"Follow friends, listen to the same song at the same time, and chat WhatsApp-style right inside the app.",
@@ -30,7 +30,7 @@
     support_d:"NovarioN is built and maintained independently, free and without ads. If you enjoy it, any support means a lot.",
     lic_title:"License & credits",
     social_title:"Social media",
-    lic_d:'NovarioN is developed by NOVA. Releases and source code: <a href="https://github.com/NatanaelSimarmata/NovarioN" rel="noopener">github.com/NatanaelSimarmata/NovarioN</a>.',
+    lic_d:'NovarioN is developed by NOVA. Official releases: <a href="https://github.com/NatanaelSimarmata/NovarioN" rel="noopener">github.com/NatanaelSimarmata/NovarioN</a>.',
     data_d:"Music & lyrics data from YouTube Music, Deezer & LRCLIB.",
     nf_t:"This page drifted into the void.",nf_b:"Back to home"
   };
